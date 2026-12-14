@@ -150,6 +150,16 @@ natural_scroll = true
 "Shift+Print" = "spawn noctalia msg screenshot-fullscreen"
 "Ctrl+Print" = "spawn noctalia msg screenshot-fullscreen pick"
 
+# Media and brightness keys
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+
 # Applications and session
 "Mod+Return" = { action = "spawn kitty", repeat = false }
 "Mod+R" = "spawn noctalia msg panel-toggle launcher"
@@ -158,6 +168,7 @@ natural_scroll = true
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
 "Mod+E" = {action = "spawn nautilus -w", repeat = false }
 "Mod+Shift+Comma" = { action = "spawn noctalia msg settings-open", repeat = false }
+"Mod+Shift+W" = {action = "spawn noctalia msg desktop-widgets-toggle-edit", repeat = false}
 
 # Focus and movement
 "Mod+Left" = "window-focus-left"
