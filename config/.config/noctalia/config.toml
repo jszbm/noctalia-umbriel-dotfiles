@@ -36,6 +36,7 @@ directory = "~/Pictures/bg"
 
 [shell]
 font_family = "Inter"
+polkit_agent = true
 
 [shell.screenshot]
 directory = "~/Pictures/Screenshots"
